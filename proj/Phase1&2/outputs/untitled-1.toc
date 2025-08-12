@@ -1,5 +1,0 @@
-\contentsline {chapter}{\numberline {1}Your Chapter Title Here}{2}{}%
-\contentsline {section}{\numberline {1.1}Your Section title Here}{2}{}%
-\contentsline {subsection}{\numberline {1.1.1}Your Subsection title here}{2}{}%
-\contentsline {subsubsection}{Your subsubsection title here}{2}{}%
-\contentsline {paragraph}{Your paragraph title here}{2}{}%
