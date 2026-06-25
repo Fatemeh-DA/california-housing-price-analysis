@@ -79,4 +79,4 @@ def prepare_data(df):
         index=X.index
     )
 
-    return X_prepared, y
+    return X_prepared, y, full_pipeline
