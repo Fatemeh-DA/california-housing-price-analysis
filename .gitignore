@@ -1,8 +1,26 @@
-*.pdf
+# Python
+__pycache__/
+*.py[cod]
 
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Documents
+*.pdf
 *.docx
 
+# Personal
 /proj
 
-
-/.vscode
+# Operating system
+.DS_Store
+Thumbs.db
