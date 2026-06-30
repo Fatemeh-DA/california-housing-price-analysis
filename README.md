@@ -1,10 +1,5 @@
 # California Housing Price Prediction using Machine Learning
 
-![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.4-orange?logo=scikitlearn)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter)
-![License](https://img.shields.io/badge/License-MIT-green)
-
 ## Technologies
 
 - Python
@@ -203,8 +198,3 @@ Potential extensions include:
 * Applying model explainability techniques such as SHAP
 * Packaging the preprocessing pipeline and trained model for deployment
 
----
-
-## License
-
-This project is released under the MIT License.
