@@ -1,14 +1,5 @@
 # California Housing Price Prediction using Machine Learning
 
-## Technologies
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-learn
-- Jupyter Notebook
-
 This project develops an end-to-end machine learning pipeline for predicting California housing prices using the California Housing dataset. It demonstrates the complete supervised learning workflow, including exploratory data analysis, preprocessing, feature engineering, model comparison, hyperparameter optimization, and final evaluation using Scikit-learn. 
 
 This project was originally developed for a university Data Mining course and later refined into a portfolio project through improvements to code organization, documentation, model evaluation, and overall reproducibility.
