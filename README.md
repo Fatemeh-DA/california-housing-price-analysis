@@ -1,6 +1,6 @@
 # California Housing Price Prediction using Machine Learning
 
-This project develops an end-to-end machine learning pipeline for predicting California housing prices using the California Housing dataset. It demonstrates the complete supervised learning workflow, including exploratory data analysis, preprocessing, feature engineering, model comparison, hyperparameter optimization, and final evaluation using Scikit-learn. 
+This project implements an end-to-end supervised machine learning pipeline for predicting California housing prices using the California Housing dataset. It covers exploratory data analysis, preprocessing, feature engineering, model selection, hyperparameter tuning, and evaluation using Scikit-learn.
 
 This project was originally developed for a university Data Mining course and later refined into a portfolio project through improvements to code organization, documentation, model evaluation, and overall reproducibility.
 
@@ -41,8 +41,7 @@ This project uses the **California Housing** dataset, which contains demographic
 ---
 
 ## Exploratory Data Analysis
-
-The geographic distribution of the dataset reveals clear spatial patterns in housing prices. Higher-valued properties are concentrated along the California coast, while inland regions generally exhibit lower prices. Point size represents district population, and color indicates the `median house value`.
+The figure below illustrates the geographic distribution of California census districts. Marker size represents district `population`, while color indicates the `median house value`. Higher-priced districts are concentrated along the California coast, whereas inland regions generally have lower housing prices.
 
 <p align="center">
   <img src="images/correlation_heatmap.png" width="700">
@@ -79,8 +78,7 @@ Based on cross-validation performance, **Random Forest Regressor** was selected 
 ## Results
 
 ### Model Comparison
-
-The tuned Random Forest model achieved the lowest cross-validation and test `RMSE`, demonstrating the best balance between predictive accuracy and generalization.
+The tuned Random Forest model achieved the lowest cross-validation and `test RMSE`(`49969`), demonstrating the best balance between predictive accuracy and generalization.
 
 ### Final Model Performance
 
@@ -171,12 +169,6 @@ jupyter lab
 
 * The dataset contains capped house values around $500,000, which affects prediction performance for expensive properties.
 * The model was trained on housing data from California and may not generalize to other geographic regions without retraining.
-
----
-
-## Acknowledgments
-
-This project was originally developed for a university Data Mining course and later refactored into a portfolio project to improve code quality, documentation, evaluation, and repository organization.
 
 ---
 
