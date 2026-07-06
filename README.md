@@ -1,6 +1,6 @@
 # California Housing Price Prediction using Machine Learning
 
-This project implements an end-to-end supervised machine learning pipeline for predicting California housing prices using the California Housing dataset. It covers exploratory data analysis, preprocessing, feature engineering, model selection, hyperparameter tuning, and evaluation using Scikit-learn.
+This project implements an end-to-end supervised machine learning pipeline for predicting California housing prices using the California Housing dataset. It covers exploratory data analysis, preprocessing, feature engineering, model comparison, hyperparameter tuning, and evaluation using Scikit-learn.
 
 This project was originally developed for a university Data Mining course and later refined into a portfolio project through improvements to code organization, documentation, model evaluation, and overall reproducibility.
 
@@ -56,20 +56,6 @@ The figure below illustrates the geographic distribution of California census di
   <img src="images/correlation_heatmap.png" width="700">
 </p>
 
-## Machine Learning Workflow
-
-The notebook follows the typical workflow used in applied machine learning projects:
-
-1. Dataset exploration
-2. Exploratory data analysis
-3. Data preprocessing
-4. Feature engineering
-5. Model training
-6. Model comparison using cross-validation
-7. Hyperparameter optimization
-8. Final evaluation on the test set
-9. Feature importance analysis
-
 ---
 
 ## Models Evaluated
@@ -87,7 +73,7 @@ Based on cross-validation performance, **Random Forest Regressor** was selected 
 ## Results
 
 ### Model Comparison
-The tuned Random Forest model achieved the lowest cross-validation and `test RMSE`(`49969`), demonstrating the best balance between predictive accuracy and generalization.
+The tuned Random Forest model achieved the lowest cross-validation and test RMSE (49969), demonstrating the best balance between predictive accuracy and generalization.
 
 ### Final Model Performance
 
