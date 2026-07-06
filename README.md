@@ -19,6 +19,15 @@ This project was originally developed for a university Data Mining course and la
 
 ---
 
+## Project Workflow
+
+<p align="center">
+  <img src="images/machine_learning_workflow.svg" width="900">
+</p>
+
+
+---
+
 ## Dataset
 
 This project uses the **California Housing** dataset, which contains demographic, geographic, and housing-related information collected from California census districts.
